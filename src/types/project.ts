@@ -27,6 +27,8 @@ export interface Project {
   liveUrl?: string;
   /** Path under /public/images/projects/<slug>/ */
   heroImage: string;
+  /** Render a typographic cover instead of an image while keeping the project public. */
+  textOnly?: boolean;
   hasCaseStudy: boolean;
   /**
    * true = no real assets yet. Featured projects still render a titled shell;
@@ -39,15 +41,15 @@ export const projects: Project[] = [
   // ───────────── Featured product work ─────────────
   {
     slug: "deysure",
-    title: "DeySure",
+    title: "DeySure Monitor",
     section: "featured",
-    tags: ["SaaS", "Product Design", "0→1"],
+    tags: ["SaaS", "Developer Tools", "Product Design & Development"],
     summary:
-      "Turning agreements, commitments, money and deadlines into something people can actually manage.",
-    role: "Sole product designer; also built the product",
+      "A monitoring platform for application errors, uptime checks, incidents and operational alerts.",
+    role: "Product Designer & Developer",
     timeline: "Ongoing",
     year: "2026",
-    liveUrl: "https://www.deysure.space",
+    liveUrl: "https://monitor.deysure.space",
     heroImage: "/images/projects/deysure/hero.png",
     hasCaseStudy: true,
     isPlaceholder: true,
@@ -58,21 +60,37 @@ export const projects: Project[] = [
     section: "featured",
     tags: ["Retail Operations", "ERP", "Internal Product"],
     summary: "Designing the operational system behind a multi-branch gadget business.",
-    role: "Sole product designer; also built the product",
-    timeline: "~1 month (design)",
+    role: "Head of IT · Product Designer & Developer",
+    timeline: "Ongoing",
     year: "2025–2026",
-    // liveUrl intentionally omitted — internal tool
+    liveUrl: "https://mickkystore.shop",
     heroImage: "/images/projects/mickkystore/hero.png",
     hasCaseStudy: true,
     isPlaceholder: true,
   },
   {
-    slug: "swiftbeds",
-    title: "SwiftBeds / GRN Connect",
+    slug: "ikejahub",
+    title: "IkejaHub",
     section: "featured",
-    tags: ["Hospitality", "Booking", "Consumer Product"],
-    summary: "Designing a clearer path from discovering accommodation to completing a booking.",
-    role: "Sole designer",
+    tags: ["SaaS", "Retail Operations", "Product Development"],
+    summary:
+      "Built a multi-tenant workspace for Nigerian gadget dealers, bringing shop management, inventory, POS, sales, customers and expenses into one operations platform.",
+    role: "Product Designer & Software Developer",
+    timeline: "2026",
+    year: "2026",
+    // The Vercel deployment currently has access protection enabled.
+    heroImage: "/images/projects/ikejahub/hero.png",
+    textOnly: true,
+    hasCaseStudy: false,
+    isPlaceholder: false,
+  },
+  {
+    slug: "swiftbeds",
+    title: "SwiftBeds",
+    section: "featured",
+    tags: ["Hospitality", "Booking", "Product Design"],
+    summary: "Product design for a hospitality booking experience. The company has since ceased operations.",
+    role: "Product Designer",
     timeline: "~2 weeks (design)",
     year: "2025",
     heroImage: "/images/projects/swiftbeds/hero.png",
@@ -84,10 +102,11 @@ export const projects: Project[] = [
     title: "LetStudy Portal",
     section: "featured",
     tags: ["EdTech", "Product Design"],
-    summary: "Designing digital learning experiences across education workflows.",
-    role: "Sole designer",
+    summary: "A live education portal designed to support digital learning workflows.",
+    role: "Product Designer",
     timeline: "~2 months (design)",
     year: "2025",
+    liveUrl: "https://letstudyportal.com",
     heroImage: "/images/projects/letstudy-portal/hero.png",
     hasCaseStudy: true,
     isPlaceholder: true,
@@ -99,13 +118,14 @@ export const projects: Project[] = [
     title: "Bbarive",
     section: "more",
     tags: ["Product Design"],
-    summary: "TBC — write once real materials are in.",
+    summary: "Product design for a Canadian transportation company.",
     role: "Product Designer",
     timeline: "TBC",
     year: "2024",
     heroImage: "/images/projects/bbarive/hero.png",
+    textOnly: true,
     hasCaseStudy: false,
-    isPlaceholder: true,
+    isPlaceholder: false,
   },
   {
     slug: "emr-lifepoint",

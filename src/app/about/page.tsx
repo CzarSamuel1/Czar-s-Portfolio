@@ -51,10 +51,10 @@ export default function AboutPage() {
           </Draggable>
           <div className="flex flex-col gap-6">
             <Draggable inView rotate={2.5} delay={0.1}>
-              <Sticky tone="sage">Right now: designing and building <b>DeySure</b>.</Sticky>
+              <Sticky tone="sage">Right now: building <b>DeySure Monitor</b>, a platform for application errors, uptime and incidents.</Sticky>
             </Draggable>
             <Draggable inView rotate={-2} delay={0.2}>
-              <Sticky tone="sky">Also running <b>MickkyStore</b>, and built the software behind its three branches.</Sticky>
+              <Sticky tone="sky">At <b>MickkyStore</b>, I lead IT and build software for its e-commerce and retail operations.</Sticky>
             </Draggable>
           </div>
         </section>

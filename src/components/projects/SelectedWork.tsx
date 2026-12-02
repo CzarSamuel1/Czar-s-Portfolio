@@ -14,7 +14,7 @@ export function ProjectFolder({ project, tone }: { project: Project; tone: strin
       </div>
       <div className="bg-[var(--color-paper-muted)] p-6">
         <div className="relative aspect-[16/10] overflow-hidden bg-[var(--color-ink)]">
-          {project.isPlaceholder ? (
+          {(project.isPlaceholder || project.textOnly) ? (
             <div className="grid h-full place-items-center px-6 text-center">
               <span className="pixel text-3xl text-white/90 md:text-4xl">{project.title}</span>
             </div>
@@ -113,7 +113,7 @@ function StackPanel({ project, index, isLast }: { project: Project; index: numbe
         {/* Image framed like a selected layer */}
         <div className="relative order-first self-center md:order-none">
           <div className="relative aspect-[16/10] border border-[var(--color-ink)] bg-[var(--color-ink)]">
-            {project.isPlaceholder ? (
+            {(project.isPlaceholder || project.textOnly) ? (
               <div className="grid h-full place-items-center px-6 text-center">
                 <span className="pixel text-3xl text-white/90 md:text-5xl">{project.title}</span>
               </div>

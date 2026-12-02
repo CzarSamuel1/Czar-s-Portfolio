@@ -2,7 +2,8 @@ const capabilities = [
   { title: "Product Design", color: "var(--color-mustard)", description: "UX/UI, user flows, information architecture, interaction design." },
   { title: "Systems", color: "var(--color-green)", description: "Dashboards, complex workflows, design systems, responsive interfaces." },
   { title: "Product Thinking", color: "var(--color-rose)", description: "Feature definition, product structure, UX decisions, prototyping." },
-  { title: "Collaboration", color: "var(--color-sky)", description: "Developer collaboration, design handoff, frontend understanding." },
+  { title: "Product Development", color: "var(--color-sky)", description: "Frontend implementation, integrations, data workflows, and shipping working software." },
+  { title: "Collaboration", color: "var(--color-sage)", description: "Developer collaboration, design handoff, and cross-functional product work." },
 ];
 
 export function Capabilities() {

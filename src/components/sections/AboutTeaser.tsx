@@ -52,12 +52,12 @@ export function AboutTeaser() {
         <SwipeRow className="sm:gap-8">
           <Draggable inView rotate={-2.5} className="w-[78%] max-w-xs shrink-0 snap-center sm:w-80">
             <Sticky tone="note" className="text-left">
-              Right now: designing and building <b>DeySure</b>, a Nigerian-first app for agreements, invoices, and reminders.
+              Right now: building <b>DeySure Monitor</b>, a developer monitoring platform for errors, uptime and incidents.
             </Sticky>
           </Draggable>
           <Draggable inView rotate={2} delay={0.12} className="w-[78%] max-w-xs shrink-0 snap-center sm:w-80">
             <Sticky tone="sage" className="text-left">
-              Also: I run <b>MickkyStore</b>, a phone retail and repair business, and built the software behind its three branches.
+              At <b>MickkyStore</b>, I lead IT and build software for its e-commerce and retail operations.
             </Sticky>
           </Draggable>
         </SwipeRow>

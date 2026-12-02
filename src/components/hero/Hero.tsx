@@ -7,8 +7,8 @@ import { WordReveal } from "@/components/canvas/WordReveal";
 const handles = ["-left-1 -top-1", "-right-1 -top-1", "-left-1 -bottom-1", "-right-1 -bottom-1"];
 
 const notes = [
-  { tone: "sage", rotate: -4, delay: 0.7, body: <>Building <b>DeySure</b>, a Nigerian-first agreements and money tracker.</> },
-  { tone: "note", rotate: 4, delay: 0.85, body: <>Designed and built <b>MickkyStore</b>, which runs three branches.</> },
+  { tone: "sage", rotate: -4, delay: 0.7, body: <>Building <b>DeySure Monitor</b>, a platform for application errors, uptime and incidents.</> },
+  { tone: "note", rotate: 4, delay: 0.85, body: <>Built <b>IkejaHub</b>, a multi-tenant workspace for Nigerian gadget dealers.</> },
 ] as const;
 
 export function Hero() {
@@ -61,7 +61,7 @@ export function Hero() {
         {/* Stickers sit above the headline, then float out to its sides on wide screens */}
         <div className="mb-8 flex flex-wrap justify-center gap-4 2xl:contents">
           <Draggable rotate={-8} delay={1} className="2xl:absolute 2xl:-left-44 2xl:top-3">
-            <Sticker color="var(--color-mustard)">PRODUCT DESIGNER</Sticker>
+            <Sticker color="var(--color-mustard)">PRODUCT DESIGNER + BUILDER</Sticker>
           </Draggable>
           <Draggable rotate={6} delay={1.1} className="2xl:absolute 2xl:-right-36 2xl:-top-6">
             <Sticker color="var(--color-rose)" tail="right" className="!text-white">LAGOS · WAT</Sticker>

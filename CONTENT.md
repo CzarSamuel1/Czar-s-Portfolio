@@ -2,7 +2,8 @@
 
 ## Add a project
 1. Add an entry to `projects` in `src/types/project.ts` (choose `section`: featured / more / brand).
-2. Put real exports in `public/images/projects/<slug>/` and set `isPlaceholder: false`.
+2. If you have real exports, put them in `public/images/projects/<slug>/` and set `isPlaceholder: false`.
+   If there are no screenshots, set `textOnly: true` and `isPlaceholder: false` for a public typographic cover.
 3. Optional case study: `src/content/case-studies/<slug>.mdx`, then `hasCaseStudy: true`.
    No other file needs editing.
 
