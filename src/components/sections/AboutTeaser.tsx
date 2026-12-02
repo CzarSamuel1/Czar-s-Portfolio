@@ -42,7 +42,6 @@ export function AboutTeaser() {
         ))}
       </span>
 
-      {/* PLACEHOLDER copy — draft from what you've told me; edit to your own voice */}
       <ScrollText
         text="I'm Samuel, a product designer in Lagos who maps how a business really runs, then designs and builds the software around it."
         className="mx-auto mt-10 max-w-4xl text-[clamp(1.6rem,4.2vw,3.1rem)] font-semibold leading-[1.12] tracking-tight"
@@ -52,7 +51,7 @@ export function AboutTeaser() {
         <SwipeRow className="sm:gap-8">
           <Draggable inView rotate={-2.5} className="w-[78%] max-w-xs shrink-0 snap-center sm:w-80">
             <Sticky tone="note" className="text-left">
-              Right now: building <b>DeySure Monitor</b>, a developer monitoring platform for errors, uptime and incidents.
+              Building <b>DeySure Monitor</b>, a platform for application errors, uptime, incidents and team visibility.
             </Sticky>
           </Draggable>
           <Draggable inView rotate={2} delay={0.12} className="w-[78%] max-w-xs shrink-0 snap-center sm:w-80">
@@ -72,7 +71,7 @@ export function AboutTeaser() {
         <div className="flex flex-wrap items-center justify-center gap-3 md:gap-4">
           <Tag bg="var(--color-rose)" fg="#fff" delay={0.1}>EdTech</Tag>
           <Pop delay={0.18}><Diamonds bg="var(--color-rose)" /></Pop>
-          <Tag bg="var(--color-sky)" delay={0.26}>Agreements &amp; money</Tag>
+          <Tag bg="var(--color-sky)" delay={0.26}>Developer tools</Tag>
         </div>
       </div>
 
