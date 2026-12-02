@@ -1,93 +1,53 @@
-## Context
+## At a glance
 
-MickkyStore is retail operations software for a multi-branch business in
-Lagos (Lekki, Gbagada, Ikeja) — internal software, not a public product.
-It replaces what would otherwise be spreadsheets, WhatsApp, and memory
-for running a multi-branch retail operation.
+MickkyStore is a multi-branch gadget retail business in Lagos, with operations across Ikeja, Gbagada and Lekki. Its internal software supports the people and processes behind sales, inventory, repairs and day-to-day administration.
 
-{/* PLACEHOLDER: what existed before MickkyStore — spreadsheets? paper?
-nothing formal? A sentence or two on the actual "before" state would
-sharpen the problem framing. */}
+- **My role:** Head of IT · Product Designer & Developer
+- **Focus:** Retail operations · Internal tools · E-commerce
+- **Storefront:** [mickkystore.shop](https://mickkystore.shop)
 
 ## The problem
 
-A multi-branch retail operation has to coordinate inventory, sales,
-repairs, and staff across locations, without losing track of who did
-what, where, and when.
+Running retail operations across multiple locations creates connected information needs. Teams need to know what stock is available, what has been sold, what is being repaired, who is responsible for each task and how activity moves between branches.
 
-{/* PLACEHOLDER: one or two sentences on the specific pain that pushed
-this from "would be nice" to "had to build it" — e.g. a stock
-discrepancy between branches, a repair with no accountability, payroll
-errors. */}
+The product challenge is to make those workflows visible and manageable without forcing staff to piece together the state of the business from disconnected screens and conversations.
 
 ## My role
 
-Sole product designer — and after designing it, built the product
-myself.
+I lead IT and contribute across product design and software development. I work on understanding operational needs, structuring workflows, designing interfaces and implementing the software that supports the business.
 
-## Approach
+This is an ongoing product, so the work also includes maintaining existing functionality and improving it as operational needs change.
 
-MickkyStore is organized around distinct operational modules —
-Accounting, Inventory, Repair Tracking, and Team Space (staff/HR) — all
-surfaced through a single Super Admin dashboard rather than as separate
-disconnected tools.
+## Product structure
 
-{/* PLACEHOLDER: why these specific modules, and why a unified admin
-view rather than separate apps per function? Any reasoning on module
-boundaries (e.g. why Repair Tracking is its own module rather than part
-of Inventory) would strengthen this section. */}
+The staff platform brings key business functions into one connected environment:
 
-## Key decisions
+- **Inventory:** stock control, stock movement and branch-aware workflows.
+- **Accounting:** financial records and operational money workflows.
+- **Repair tracking:** repair records with customer and device details, serial or IMEI numbers, assigned engineers, status and diagnosis notes.
+- **Team Space:** staff records, attendance and payroll workflows.
+- **E-commerce operations:** product and order management connected to the public storefront.
 
-### One dashboard, not a pile of tools
+## Key product decisions
 
-The Super Admin dashboard surfaces staff count, total sales, open and
-completed repairs, and recent activity in one view, with quick-access
-tiles into Accounting, Inventory, Cross Messaging, and Repair Tracking
-— built so a manager can see the state of the business without
-switching between systems.
+### Give each operational job a clear home
 
-### Repairs tracked like support tickets, not a spreadsheet row
+Inventory, accounting, repairs and staff administration have different users and rules. Keeping them as distinct modules makes each workflow easier to navigate, while the wider staff platform provides a shared operational environment.
 
-Each repair carries the customer's details, device, and **serial/IMEI
-number**, the logged issue, the assigned engineer, a status
-(e.g. *In Progress*), expected completion date, and diagnosis notes —
-closer to a support-ticket workflow than a simple repairs list, which
-matters for accountability across branches.
+### Make repair progress traceable
 
-### Staff accountability is branch-aware, not just role-based
+A repair record carries the details needed to follow work through its lifecycle: the customer's device, reported issue, assigned engineer, current status and diagnosis. This gives staff more context than a simple list of repair requests.
 
-The Team Space module ties attendance and payroll to branch location —
-a staff-location map, Early/Late attendance status, and a full payroll
-flow (salary, bonus, deductions, net salary) — reflecting that a
-multi-branch operation needs to know not just *who* did something, but
-*where*.
+### Reflect branch context in operations
 
-{/* PLACEHOLDER: one more decision — e.g. the multi-step "Add New
-Employee" flow (Personal Info → Job Info → Account Access) and why it's
-broken into stages, or the stock-transfer-between-branches flow in
-Inventory. */}
+A multi-location business needs to understand where work and stock belong. Branch-aware workflows help connect activity to the right location, rather than treating the business as one undifferentiated shop.
 
-## Product experience
+### Connect product management to the customer storefront
 
-{/* Screens: Super Admin dashboard, Accounting, Inventory, Repair
-Tracking (log + detail), Team Space (staff location map, attendance,
-payroll, Add New Employee flow). Add annotated screenshots here. */}
+The e-commerce workflow links internal product and order management with the public shopping experience. Product information needs to be managed consistently so that what staff maintain can be presented to customers accurately.
 
-{/* OPEN QUESTION — flagging before writing further: the Figma
-designs show a pink/magenta web dashboard and a separate yellow/orange
-mobile app ("Mickkystore Software"). Confirm which is the current,
-shipped visual identity to represent here — and whether the mobile app
-should be included as its own section or left out. */}
+## What this project demonstrates
 
-## Outcome
+MickkyStore is a practical example of designing for real operational complexity. The work spans staff-facing systems and customer-facing commerce, with attention to permissions, accountability, inventory accuracy and the details that make daily workflows usable.
 
-{/* PLACEHOLDER: no outcome data confirmed yet. This is long-running,
-actively used internal software — if it's genuinely in daily use across
-all three branches, that's a fair, verifiable thing to state plainly
-(no invented numbers needed). Confirm before writing. */}
-
-## Reflection
-
-{/* PLACEHOLDER — what you'd improve or do differently, now that you've
-both designed and built (and are still maintaining) it. */}
+I have not included efficiency percentages, revenue impact or other performance claims because I do not have verified figures to publish.
