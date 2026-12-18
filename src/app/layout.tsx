@@ -33,17 +33,17 @@ const hand = Caveat({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://example-replace-with-real-domain.com"),
+  metadataBase: new URL("https://czar-s-portfolio-25lv.vercel.app"),
   title: {
-    default: "Product Designer | Samuel Monday",
+    default: "Samuel Monday | Product Designer & Builder",
     template: "%s | Samuel Monday",
   },
   description:
-    "Product Designer building digital products from idea to interface.",
+    "Samuel Monday is a Lagos-based product designer and builder creating thoughtful digital products, business systems and software experiences.",
   openGraph: {
-    title: "Product Designer | Samuel Monday",
+    title: "Samuel Monday | Product Designer & Builder",
     description:
-      "Product Designer building digital products from idea to interface.",
+      "A Lagos-based product designer and builder creating thoughtful digital products, business systems and software experiences.",
     type: "website",
   },
 };
