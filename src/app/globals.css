@@ -112,3 +112,57 @@ body {
 @media (max-width: 767.98px) {
   body { padding-bottom: 6.5rem; } /* clear the bottom dock */
 }
+
+
+/* Quiet motion polish: keep the paper-and-canvas language, just give it a pulse. */
+@keyframes sticker-drift {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -2px; }
+}
+
+@keyframes section-arrive {
+  from { opacity: 0.78; translate: 0 14px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sticker {
+    animation: sticker-drift 7s ease-in-out infinite;
+    transition: filter 220ms ease, box-shadow 220ms ease;
+  }
+
+  .sticker:hover {
+    filter: saturate(1.12);
+    box-shadow: 0 5px 0 rgba(20, 19, 18, 0.85);
+  }
+
+  main section .bg-white {
+    transition: translate 240ms cubic-bezier(0.2, 0.75, 0.25, 1),
+      box-shadow 240ms ease;
+  }
+
+  main section .bg-white:hover {
+    translate: 0 -3px;
+  }
+
+  main a.group > div {
+    transition: translate 260ms cubic-bezier(0.2, 0.75, 0.25, 1);
+  }
+
+  main a.group:hover > div {
+    translate: 0 -3px;
+  }
+
+  @supports (animation-timeline: view()) {
+    main > section {
+      animation: section-arrive linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 24%;
+    }
+  }
+}
+
+::selection {
+  color: var(--color-ink);
+  background: var(--color-sky);
+}
